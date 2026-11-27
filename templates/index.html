@@ -5,8 +5,8 @@
 {% block og_title %}{{ section.title }}{% endblock %}
 {% block og_description %}{{ section.description }}{% endblock %}
 
-{# What search engines read about the page: who is behind it, the
-   application and the paper. Only what the page itself says. #}
+{# What search engines read about the page: who is behind it and the
+   application. Only what the page itself says. #}
 {% block structured %}
 {% set t = section.extra %}
 <script type="application/ld+json">
@@ -30,12 +30,6 @@
       "description": {{ section.description | json_encode() | safe }},
       "url": "{{ config.base_url | safe }}/",
       "publisher": { "@id": "{{ config.base_url | safe }}/#organization" }
-    },
-    {
-      "@type": "ScholarlyArticle",
-      "headline": {{ t.paper_title | json_encode() | safe }},
-      "url": "{{ t.paper_url | safe }}",
-      "isAccessibleForFree": true
     }
   ]
 }
@@ -82,7 +76,6 @@
       {% for point in t.coming_points %}<li>{{ point }}</li>{% endfor %}
     </ul>
     {% for p in t.coming %}<p>{{ p | markdown(inline=true) | safe }}</p>{% endfor %}
-    <p class="paper">{{ t.paper_intro }} <a href="{{ t.paper_url }}" target="_blank" rel="noopener"><cite>{{ t.paper_title }}</cite></a>, {{ t.paper_venue }}</p>
   </section>
 
   <section aria-labelledby="name">
