@@ -21,7 +21,7 @@
       "logo": "{{ get_url(path='apple-touch-icon.png') | safe }}",
       "email": "{{ t.email }}",
       "description": {{ config.description | json_encode() | safe }},
-      "sameAs": ["{{ t.github | safe }}"]
+      "sameAs": ["{{ t.linkedin_company | safe }}", "{{ t.github | safe }}"]
     },
     {
       "@type": "SoftwareApplication",
@@ -100,6 +100,7 @@
       <a class="button big" href="{{ mailto | safe }}"><svg class="mail" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>{{ t.email }}</a>
       {# TODO: link GitHub (t.github) again once something public is there,
          e.g. a first version or demo. #}
+      <a href="{{ t.linkedin_company | safe }}" target="_blank" rel="noopener">{{ t.linkedin_company_label }}</a>
       <a href="{{ t.linkedin }}" target="_blank" rel="noopener">{{ t.linkedin_label }}</a>
     </p>
     {# TODO: a contact form could go here later; it needs a privacy-friendly
