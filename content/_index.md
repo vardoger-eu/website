@@ -54,12 +54,10 @@ contact_text = "Vardøger is looking for pilot users and industrial partners. If
 email = "hello@vardoger.eu"
 email_subject = "Vard%C3%B8ger"
 github = "https://github.com/vardoger-eu"
-linkedin_company = "https://www.linkedin.com/company/vard%C3%B8ger"
-linkedin_company_label = "Vardøger on LinkedIn"
-linkedin = "https://www.linkedin.com/in/hagenmek/"
-linkedin_label = "Daniel Hagen on LinkedIn"
+linkedin = "https://www.linkedin.com/company/vard%C3%B8ger"
+linkedin_label = "Vardøger on LinkedIn"
 
 # 9. Footer
-copyright = "© 2026 Daniel Hagen"
+copyright = "© 2026 Vardøger"
 made_in = "Made in Norway"
 +++
