@@ -5,13 +5,12 @@ description = "A real-time twin of your machine: multibody mechanics, hydraulics
 [extra]
 skip = "Skip to content"
 
-# 1. Hero: the wordmark, then the slogan as the page's headline, the
-# tagline under it, and the promise.
+# 1. Hero
 wordmark = "vardøger"
 badge = "In development"
-slogan = "The twin moves first. The machine follows."
-tagline = "Vardøger, the real-time twin for intelligent mechatronics."
+tagline = "The real-time twin for intelligent mechatronics"
 line = "Build your machine’s benevolent phantom double for safer, smarter operations"
+slogan = "The twin moves first. The machine follows."
 cta = "Get in touch"
 more = "What’s coming ↓"
 more_name = "What is a vardøger? ↓"
