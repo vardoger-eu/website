@@ -17,8 +17,16 @@ more_name = "What is a vardøger? ↓"
 
 # 2. What it is: the whole concept, and that it is coming
 coming_heading = "What’s coming"
+# The lead, what it combines (a list), then the rest.
+coming_lead = "Vardøger is the real-time twin for intelligent mechatronics. It is a native desktop application, written in Rust, for building, simulating and operating intelligent digital twins of machines."
+coming_combines = "It combines"
+coming_points = [
+  "Real-time multibody mechanics, hydraulics and electric drives",
+  "A 3D view with the machines’ CAD",
+  "Open links to the outside world, from game controllers and robotics middleware to industrial fieldbuses",
+]
 coming = [
-  "Vardøger is the real-time twin for intelligent mechatronics. It is a native desktop application, written in Rust, for building, simulating and operating intelligent digital twins of machines. It combines real-time multibody mechanics, hydraulics and electric drives, a 3D view with the machines’ CAD, and open links to the outside world, from game controllers and robotics middleware to industrial fieldbuses. An intelligent twin does more than mirror its machine. It predicts, advises and acts one step ahead, and shows the operator what is coming.",
+  "An intelligent twin does more than mirror its machine. It predicts, advises and acts one step ahead, and shows the operator what is coming.",
   "Vardøger is in development, and a first version is on its way. Stay tuned.",
 ]
 # The paper behind it (open access).

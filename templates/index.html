@@ -5,6 +5,43 @@
 {% block og_title %}{{ section.title }}{% endblock %}
 {% block og_description %}{{ section.description }}{% endblock %}
 
+{# What search engines read about the page: who is behind it, the
+   application and the paper. Only what the page itself says. #}
+{% block structured %}
+{% set t = section.extra %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ config.base_url | safe }}/#organization",
+      "name": "Vardøger",
+      "url": "{{ config.base_url | safe }}/",
+      "logo": "{{ get_url(path='apple-touch-icon.png') | safe }}",
+      "email": "{{ t.email }}",
+      "description": {{ config.description | json_encode() | safe }},
+      "sameAs": ["{{ t.github | safe }}"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Vardøger",
+      "applicationCategory": "EngineeringApplication",
+      "description": {{ section.description | json_encode() | safe }},
+      "url": "{{ config.base_url | safe }}/",
+      "publisher": { "@id": "{{ config.base_url | safe }}/#organization" }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": {{ t.paper_title | json_encode() | safe }},
+      "url": "{{ t.paper_url | safe }}",
+      "isAccessibleForFree": true
+    }
+  ]
+}
+</script>
+{% endblock %}
+
 {% block body %}
 {% set t = section.extra %}
 {% set mailto = "mailto:" ~ t.email ~ "?subject=" ~ t.email_subject %}
@@ -39,7 +76,12 @@
 <main id="main" class="wrap">
   <section aria-labelledby="coming">
     <h2 id="coming">{{ t.coming_heading }}</h2>
-    {% for p in t.coming %}<p{% if loop.first %} class="lead"{% endif %}>{{ p | markdown(inline=true) | safe }}</p>{% endfor %}
+    <p class="lead">{{ t.coming_lead | markdown(inline=true) | safe }}</p>
+    <p>{{ t.coming_combines }}</p>
+    <ul class="points">
+      {% for point in t.coming_points %}<li>{{ point }}</li>{% endfor %}
+    </ul>
+    {% for p in t.coming %}<p>{{ p | markdown(inline=true) | safe }}</p>{% endfor %}
     <p class="paper">{{ t.paper_intro }} <a href="{{ t.paper_url }}" target="_blank" rel="noopener"><cite>{{ t.paper_title }}</cite></a>, {{ t.paper_venue }}</p>
   </section>
 

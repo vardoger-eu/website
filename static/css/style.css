@@ -28,6 +28,15 @@
   --orange: #e8743b;
   --cyan: #6de1fa;
   --max: 64rem;
+  /* The hero's scene: AVIF where the browser can choose by type, else JPEG. */
+  --scene: url("../images/scene.jpg");
+}
+@supports (background-image: image-set(url("a.avif") type("image/avif"))) {
+  :root {
+    --scene: image-set(
+      url("../images/scene.avif") type("image/avif"),
+      url("../images/scene.jpg") type("image/jpeg"));
+  }
 }
 
 * { box-sizing: border-box; }
@@ -77,7 +86,7 @@ a:focus-visible, .skip:focus { outline: 3px solid var(--orange); outline-offset:
     linear-gradient(180deg, rgba(11, 26, 46, 0) 80%, var(--bg) 100%),
     linear-gradient(90deg, rgba(11, 26, 46, 0.92) 0%, rgba(11, 26, 46, 0.75) 30rem,
       rgba(11, 26, 46, 0.2) 46rem, rgba(11, 26, 46, 0) 56rem),
-    url("../images/scene.jpg") right center / cover no-repeat;
+    var(--scene) right center / cover no-repeat;
   background-color: var(--bg);
 }
 /* The text over the calm sea on the left, clear of the scene. */
@@ -139,6 +148,19 @@ h2::after {
   border-radius: 2px;
 }
 .lead { font-size: 1.125rem; max-width: 46rem; }
+/* What it combines, as a short list with the brand's orange marks. */
+.points { max-width: 46rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.points li { position: relative; margin: 0.35rem 0; padding-left: 1.4rem; }
+.points li::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.62em;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--orange);
+}
 main p { max-width: 46rem; }
 
 /* The bar at the top once the hero has scrolled away. */
@@ -242,7 +264,7 @@ html { scroll-behavior: smooth; }
     padding-top: 33.4vw;
     background:
       linear-gradient(180deg, rgba(11, 26, 46, 0) calc(33.4vw - 3rem), var(--bg) 33.4vw),
-      url("../images/scene.jpg") center top / 100% auto no-repeat;
+      var(--scene) center top / 100% auto no-repeat;
     background-color: var(--bg);
   }
   .hero .hero-text { padding-top: 1.75rem; padding-bottom: 0.5rem; }
@@ -257,7 +279,7 @@ html { scroll-behavior: smooth; }
     padding-top: 15rem;
     background:
       linear-gradient(180deg, rgba(11, 26, 46, 0) 11rem, var(--bg) 15rem),
-      url("../images/scene.jpg") right top / auto 15rem no-repeat;
+      var(--scene) right top / auto 15rem no-repeat;
     background-color: var(--bg);
   }
   .hero .hero-text {
