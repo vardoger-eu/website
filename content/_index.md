@@ -1,16 +1,17 @@
 +++
-title = "Vardøger, the digital twin platform for intelligent mechatronics"
-description = "Build your machine's benevolent phantom double for safer, smarter operations. The twin moves first. The machine follows."
+title = "Vardøger, the real-time twin for intelligent mechatronics"
+description = "A real-time twin of your machine: multibody mechanics, hydraulics and electric drives in one model. The twin moves first. The machine follows."
 
 [extra]
 skip = "Skip to content"
 
-# 1. Hero
+# 1. Hero: the wordmark, then the slogan as the page's headline, the
+# tagline under it, and the promise.
 wordmark = "vardøger"
 badge = "In development"
-tagline = "The digital twin platform for intelligent mechatronics"
-line = "Build your machine’s benevolent phantom double for safer, smarter operations"
 slogan = "The twin moves first. The machine follows."
+tagline = "Vardøger, the real-time twin for intelligent mechatronics."
+line = "Build your machine’s benevolent phantom double for safer, smarter operations"
 cta = "Get in touch"
 more = "What’s coming ↓"
 more_name = "What is a vardøger? ↓"
@@ -18,7 +19,7 @@ more_name = "What is a vardøger? ↓"
 # 2. What it is: the whole concept, and that it is coming
 coming_heading = "What’s coming"
 coming = [
-  "Vardøger is the digital twin platform for intelligent mechatronics. It is a native desktop application, written in Rust, for building, simulating and operating intelligent digital twins of machines. It combines real-time multibody mechanics, hydraulics and electric drives, a 3D view with the machines’ CAD, and open links to the outside world, from game controllers and robotics middleware to industrial fieldbuses. An intelligent twin does more than mirror its machine. It predicts, advises and acts one step ahead, and shows the operator what is coming.",
+  "Vardøger is the real-time twin for intelligent mechatronics. It is a native desktop application, written in Rust, for building, simulating and operating intelligent digital twins of machines. It combines real-time multibody mechanics, hydraulics and electric drives, a 3D view with the machines’ CAD, and open links to the outside world, from game controllers and robotics middleware to industrial fieldbuses. An intelligent twin does more than mirror its machine. It predicts, advises and acts one step ahead, and shows the operator what is coming.",
   "Vardøger is in development, and a first version is on its way. Stay tuned.",
 ]
 # The paper behind it (open access).

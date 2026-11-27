@@ -82,7 +82,7 @@ a:focus-visible, .skip:focus { outline: 3px solid var(--orange); outline-offset:
 }
 /* The text over the calm sea on the left, clear of the scene. */
 /* A grid: the badge and the buttons line up with the text; the logo
-   spans from the top of the wordmark down to the slogan. */
+   spans from the top of the wordmark down to the line. */
 .hero .hero-text {
   display: grid;
   grid-template-columns: auto minmax(0, 44rem);
@@ -98,30 +98,33 @@ a:focus-visible, .skip:focus { outline: 3px solid var(--orange); outline-offset:
 .hero-text .badge { grid-area: badge; justify-self: start; }
 .hero-text .titles { grid-area: titles; }
 .hero-text .actions { grid-area: actions; }
-/* From the top of the wordmark to the slogan. */
+/* From the top of the wordmark to the line. */
 .logo {
   grid-area: logo;
-  /* About as tall as the wordmark, tagline and line beside it. */
+  /* About as tall as the wordmark, slogan and tagline beside it. */
   width: clamp(7rem, 9vw, 10rem);
   height: auto;
   margin-top: 0.35rem;
 }
+/* The name, small, above the headline. */
 .wordmark {
   margin: 0;
-  font: 700 clamp(2.75rem, 7vw, 4.5rem)/1 "Space Grotesk", sans-serif;
+  font: 700 clamp(1.5rem, 3vw, 2rem)/1 "Space Grotesk", sans-serif;
   letter-spacing: -0.01em;
 }
+/* The slogan is the page's headline. */
+.slogan {
+  margin: 0.6rem 0 0;
+  font: 700 clamp(2rem, 4.6vw, 3.25rem)/1.08 "Space Grotesk", sans-serif;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
 .tagline {
-  margin: 0.5rem 0 0;
+  margin: 0.8rem 0 0;
   color: var(--cyan);
   font-size: clamp(1.125rem, 2.4vw, 1.4rem);
 }
 .line { margin: 0.4rem 0 0; color: var(--muted); }
-.slogan {
-  margin: 0.9rem 0 0;
-  color: var(--orange);
-  font: 500 1.125rem/1.4 "Space Grotesk", sans-serif;
-}
 
 /* Sections */
 main section { padding: 2.5rem 0 0.5rem; }
@@ -272,7 +275,8 @@ html { scroll-behavior: smooth; }
   }
   .logo { width: 4.5rem; margin-top: 0; }
   .hero-text .badge { align-self: center; margin: 0; }
-  .wordmark { font-size: 2.6rem; }
+  .wordmark { font-size: 1.4rem; }
+  .slogan { font-size: 2rem; }
   .tagline { font-size: 1.05rem; }
   .actions { gap: 0.6rem 1.25rem; }
   .actions .button { flex: 0 0 100%; text-align: center; }
