@@ -19,7 +19,7 @@ more_name = "What is a vardøger? ↓"
 coming_heading = "What’s coming"
 # The lead, what it combines (a list), then the rest.
 coming_lead = "Vardøger is the real-time twin for intelligent mechatronics. It is a native desktop application, written in Rust, for building, simulating and operating intelligent digital twins of machines."
-coming_combines = "It combines"
+coming_combines = "It combines:"
 coming_points = [
   "Real-time multibody mechanics, hydraulics and electric drives",
   "A 3D view with the machines’ CAD",

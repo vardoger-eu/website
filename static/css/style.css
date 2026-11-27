@@ -149,6 +149,8 @@ h2::after {
 }
 .lead { font-size: 1.125rem; max-width: 46rem; }
 /* What it combines, as a short list with the brand's orange marks. */
+/* Its label sits close to it. */
+.combines { margin-bottom: 0.3rem; }
 .points { max-width: 46rem; margin: 0 0 1rem; padding: 0; list-style: none; }
 .points li { position: relative; margin: 0.35rem 0; padding-left: 1.4rem; }
 .points li::before {
